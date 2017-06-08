@@ -1,4 +1,3 @@
-## Scaffolds syntax
 ### Configuration
 Each scaffold should starts with configuration block. Currently, all configuration is *tab size* and *class name*. Example configuration block:
 ```
