@@ -71,6 +71,6 @@ foreach (SCAFFOLD ${SCAFFOLDS})
     add_dependencies (YourMainTarget "Unwrap${NAME}")
 endforeach ()
 ```
-### Notes about ASBindGen
+### Notes about [ASBindGen](https://github.com/KonstantinTomashevich/as-bind-gen)
 1. **ASBindGen** target should be defined **before** **ScaffoldUnwrapper** targets.
 2. **ASBindGen** target should be executed after **ScaffoldUnwrapper** targets. It means that **ScaffoldUnwrapper** targets should be dependencies of **ASBindGen** target.
